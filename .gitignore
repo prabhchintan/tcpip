@@ -1,0 +1,18 @@
+# Compiled binaries
+tcp_client
+tcp_client.exe
+*.o
+*.obj
+
+# macOS debug symbols
+*.dSYM/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Windows
+*.pdb
+.DS_Store
